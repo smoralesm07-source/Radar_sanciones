@@ -6500,5 +6500,20 @@
       "subjects": [],
       "pdf_sha256": "6a371b0e8657610b0c5be592b1c89d5851dfb860744d7cf94e0761e72c0869e6"
     }
+  },
+  "12833": {
+    "resolution": "12833",
+    "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796301878",
+    "checked_at": "2026-12-03T12:44:41+00:00",
+    "analysis": {
+      "agent_version": "cmf-doc-agent-1.0",
+      "status": "failed",
+      "page_count": 18,
+      "subject_count": 0,
+      "legal_entity_count": 0,
+      "confidence": 0.0,
+      "subjects": [],
+      "pdf_sha256": "d95913ac6ccc18e39d2bed20c14b0a76871b9f8fb7018c65c56f7bc46ed087ba"
+    }
   }
 }
