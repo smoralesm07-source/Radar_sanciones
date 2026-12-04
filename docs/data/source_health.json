@@ -1,21 +1,21 @@
 [
   {
     "source": "CMF",
-    "checked_at": "2026-12-03T12:44:37+00:00",
+    "checked_at": "2026-12-04T19:16:57+00:00",
     "fetch_status": "ok",
     "parse_status": "ok",
     "rows_seen": 56,
     "events_emitted": 80,
     "latest_event_date": "2026-11-23",
-    "documents_read": 1,
-    "documents_cache_hit": 55,
+    "documents_read": 0,
+    "documents_cache_hit": 56,
     "documents_failed": 0,
     "document_entities_emitted": 56,
-    "message": "Agente documental CMF activo: 1 PDF nuevos leídos, 55 desde cache, 0 fallidos; 56 eventos individualizados desde documentos."
+    "message": "Agente documental CMF activo: 0 PDF nuevos leídos, 56 desde cache, 0 fallidos; 56 eventos individualizados desde documentos."
   },
   {
     "source": "SCJ",
-    "checked_at": "2026-12-03T12:44:43+00:00",
+    "checked_at": "2026-12-04T19:17:02+00:00",
     "fetch_status": "ok",
     "parse_status": "ok",
     "rows_seen": 24,
@@ -29,7 +29,7 @@
   },
   {
     "source": "SP",
-    "checked_at": "2026-12-03T12:44:45+00:00",
+    "checked_at": "2026-12-04T19:17:04+00:00",
     "fetch_status": "ok",
     "parse_status": "degraded",
     "rows_seen": 6,
@@ -43,7 +43,7 @@
   },
   {
     "source": "SUSESO",
-    "checked_at": "2026-12-03T12:44:44+00:00",
+    "checked_at": "2026-12-04T19:17:03+00:00",
     "fetch_status": "ok",
     "parse_status": "degraded",
     "rows_seen": 0,
@@ -57,7 +57,7 @@
   },
   {
     "source": "UAF",
-    "checked_at": "2026-12-03T12:44:35+00:00",
+    "checked_at": "2026-12-04T19:16:55+00:00",
     "fetch_status": "ok",
     "parse_status": "degraded",
     "rows_seen": 0,
