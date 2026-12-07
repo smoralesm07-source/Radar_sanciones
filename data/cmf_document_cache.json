@@ -6515,5 +6515,133 @@
       "subjects": [],
       "pdf_sha256": "d95913ac6ccc18e39d2bed20c14b0a76871b9f8fb7018c65c56f7bc46ed087ba"
     }
+  },
+  "13105": {
+    "resolution": "13105",
+    "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796687703",
+    "checked_at": "2026-12-07T23:55:07+00:00",
+    "analysis": {
+      "agent_version": "cmf-doc-agent-1.0",
+      "status": "failed",
+      "page_count": 9,
+      "subject_count": 1,
+      "legal_entity_count": 0,
+      "confidence": 0.0,
+      "subjects": [
+        {
+          "name": "Ureta",
+          "rut": "19309638-7",
+          "page_entity": 4,
+          "subject_kind": "unknown",
+          "sanction_text": "",
+          "sanction_kind": "",
+          "monto": null,
+          "unidad": "",
+          "page_sanction": null,
+          "infraction_excerpt": "",
+          "page_infraction": null,
+          "category": "Deberes de información / reportabilidad",
+          "laft_directo": false,
+          "confidence": 0.6
+        }
+      ],
+      "pdf_sha256": "d6cbbe41b931dc0361cc768db63c8212e565c0bffa761b0d4341486db4bd7753"
+    }
+  },
+  "13101": {
+    "resolution": "13101",
+    "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796687703",
+    "checked_at": "2026-12-07T23:55:09+00:00",
+    "analysis": {
+      "agent_version": "cmf-doc-agent-1.0",
+      "status": "enriched",
+      "page_count": 11,
+      "subject_count": 1,
+      "legal_entity_count": 1,
+      "confidence": 0.99,
+      "subjects": [
+        {
+          "name": "HUACHIPATO FC S.A.D.P.",
+          "rut": "77996891-K",
+          "page_entity": 3,
+          "subject_kind": "legal_entity",
+          "sanction_text": "Censura",
+          "sanction_kind": "Censura",
+          "monto": null,
+          "unidad": "Censura",
+          "page_sanction": 10,
+          "infraction_excerpt": "INFRACCIONES A LOS DEBERES DE INFORMACIÓN CONTINUA.",
+          "page_infraction": 3,
+          "category": "Deberes de información / reportabilidad",
+          "laft_directo": false,
+          "confidence": 0.99
+        }
+      ],
+      "pdf_sha256": "c825359a06ab84c36e89c5996d1eac015aa5e546ce2185941a702efcc16f8725"
+    }
+  },
+  "13100": {
+    "resolution": "13100",
+    "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796687703",
+    "checked_at": "2026-12-07T23:55:12+00:00",
+    "analysis": {
+      "agent_version": "cmf-doc-agent-1.0",
+      "status": "partial",
+      "page_count": 16,
+      "subject_count": 3,
+      "legal_entity_count": 3,
+      "confidence": 0.69,
+      "subjects": [
+        {
+          "name": "GLOBAL SOLUCIONES FINANCIERAS S.A",
+          "rut": "76120857-8",
+          "page_entity": 3,
+          "subject_kind": "legal_entity",
+          "sanction_text": "",
+          "sanction_kind": "",
+          "monto": null,
+          "unidad": "",
+          "page_sanction": null,
+          "infraction_excerpt": "INFRACCIONES A LOS DEBERES DE INFORMACIÓN CONTINUA.",
+          "page_infraction": 3,
+          "category": "Deberes de información / reportabilidad",
+          "laft_directo": false,
+          "confidence": 0.78
+        },
+        {
+          "name": "NICA LAS CONDES S.A",
+          "rut": "93930000-7",
+          "page_entity": 5,
+          "subject_kind": "legal_entity",
+          "sanction_text": "",
+          "sanction_kind": "",
+          "monto": null,
+          "unidad": "",
+          "page_sanction": null,
+          "infraction_excerpt": "",
+          "page_infraction": null,
+          "category": "Deberes de información / reportabilidad",
+          "laft_directo": false,
+          "confidence": 0.65
+        },
+        {
+          "name": "ANDACOR S.A",
+          "rut": "91400000-9",
+          "page_entity": 7,
+          "subject_kind": "legal_entity",
+          "sanction_text": "",
+          "sanction_kind": "",
+          "monto": null,
+          "unidad": "",
+          "page_sanction": null,
+          "infraction_excerpt": "",
+          "page_infraction": null,
+          "category": "Deberes de información / reportabilidad",
+          "laft_directo": false,
+          "confidence": 0.65
+        }
+      ],
+      "pdf_sha256": "5f8f96274d5d88442e04666de6cff09172eb43bc0ae025fb006218b56389a42c"
+    }
   }
 }

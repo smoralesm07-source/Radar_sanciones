@@ -1,11 +1,11 @@
 {
   "version": "0.8.0",
-  "generated_at": "2026-12-04T19:17:09+00:00",
+  "generated_at": "2026-12-07T23:55:22+00:00",
   "target_from_year": 2020,
   "bootstrap_pending": false,
-  "event_count": 1026,
+  "event_count": 1031,
   "note": "Instalación inicial. El workflow bootstrap-live materializa la primera captura OSINT antes de considerar completa la publicación.",
-  "entity_count": 204,
+  "entity_count": 207,
   "current_data_from_year": 2020,
-  "latest_event_date": "2026-11-23"
+  "latest_event_date": "2026-12-01"
 }
