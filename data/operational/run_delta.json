@@ -1,6 +1,6 @@
 {
   "version": "0.8",
-  "run_at": "2026-12-08T21:59:18+00:00",
+  "run_at": "2026-12-10T00:59:35+00:00",
   "status": "changed",
   "counts": {
     "new_events": 0,
@@ -25,7 +25,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN AL SEÑOR JUAN GUILLERMO AGÜERO URETA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN AL SEÑOR JUAN GUILLERMO AGÜERO URETA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -44,8 +44,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=e20016108400b52eecc93b2889af31e5VFdwQmVVNXFSWGhOUkdNd1RXcE5kMDlSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -63,7 +63,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°13101 individualiza a HUACHIPATO FC S.A.D.P. (RUT 77996891-K). Sanción: Censura. Hecho/cargo extraído: INFRACCIONES A LOS DEBERES DE INFORMACIÓN CONTINUA.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A ENTIDADES QUE INDICA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.3, sanción p.10, hecho/cargo p.3).",
@@ -90,8 +90,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4b1b7031b9efdec256deb7909d0b5a9cVFdwQmVVNXFSWGhOUkdNd1RXcEpORTVSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -109,7 +109,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°13100 individualiza a GLOBAL SOLUCIONES FINANCIERAS S.A (RUT 76120857-8). Sanción: sanción no extraída. Hecho/cargo extraído: INFRACCIONES A LOS DEBERES DE INFORMACIÓN CONTINUA.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A SOCIEDADES QUE INDICA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.3, hecho/cargo p.3).",
@@ -147,8 +147,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -166,7 +166,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°13100 individualiza a NICA LAS CONDES S.A (RUT 93930000-7). Sanción: sanción no extraída. Materia clasificada: Deberes de información / reportabilidad.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A SOCIEDADES QUE INDICA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.5).",
@@ -204,8 +204,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -223,7 +223,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°13100 individualiza a ANDACOR S.A (RUT 91400000-9). Sanción: sanción no extraída. Materia clasificada: Deberes de información / reportabilidad.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A SOCIEDADES QUE INDICA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.7).",
@@ -261,8 +261,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=c886a888285fab21830adb78b835062dVFdwQmVVNXFSWGhOUkdNd1RXcEpORTEzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -280,7 +280,7 @@
         "laft_directo": false,
         "resumen": "RESUELVE REPOSICIÓN DEDUCIDA POR CROWE AUDITORES CONSULTORES SPA y SERGIO EDUARDO BASCUÑÁN RIVERA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "RESUELVE REPOSICIÓN DEDUCIDA POR CROWE AUDITORES CONSULTORES SPA y SERGIO EDUARDO BASCUÑÁN RIVERA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -299,8 +299,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1ce687fa382526fb6c6452a23419fa96VFdwQmVVNXFSWGhOUkdONlRXcHJlVTVCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -318,7 +318,7 @@
         "laft_directo": false,
         "resumen": "RESUELVE RECURSO DE REPOSICIÓN DEDUCIDO POR MICHAEL CLARK VARELA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbaec5907d874958995161549d5a7d31VFdwQmVVNXFSWGhOUkdONFQxUlZNVTEzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbaec5907d874958995161549d5a7d31VFdwQmVVNXFSWGhOUkdONFQxUlZNVTEzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "RESUELVE RECURSO DE REPOSICIÓN DEDUCIDO POR MICHAEL CLARK VARELA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -337,8 +337,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbaec5907d874958995161549d5a7d31VFdwQmVVNXFSWGhOUkdONFQxUlZNVTEzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbaec5907d874958995161549d5a7d31VFdwQmVVNXFSWGhOUkdONFQxUlZNVTEzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbaec5907d874958995161549d5a7d31VFdwQmVVNXFSWGhOUkdONFQxUlZNVTEzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbaec5907d874958995161549d5a7d31VFdwQmVVNXFSWGhOUkdONFQxUlZNVTEzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -356,7 +356,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A ANDRÉS JAVIER HUGO ARAYA FALCONE",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbbb38b7db1b6038aa49b869ea9026d3VFdwQmVVNXFSWGhOUkdONFQxUlZNVTFuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbbb38b7db1b6038aa49b869ea9026d3VFdwQmVVNXFSWGhOUkdONFQxUlZNVTFuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A ANDRÉS JAVIER HUGO ARAYA FALCONE",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -375,8 +375,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbbb38b7db1b6038aa49b869ea9026d3VFdwQmVVNXFSWGhOUkdONFQxUlZNVTFuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbbb38b7db1b6038aa49b869ea9026d3VFdwQmVVNXFSWGhOUkdONFQxUlZNVTFuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbbb38b7db1b6038aa49b869ea9026d3VFdwQmVVNXFSWGhOUkdONFQxUlZNVTFuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cbbb38b7db1b6038aa49b869ea9026d3VFdwQmVVNXFSWGhOUkdONFQxUlZNVTFuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -394,7 +394,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A JUAN ENRIQUE CONCHA URETA.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d7483bca8bc46432962f92b8fd6782f4VFdwQmVVNXFSWGhOUkdOM1QxUlZNazUzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d7483bca8bc46432962f92b8fd6782f4VFdwQmVVNXFSWGhOUkdOM1QxUlZNazUzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A JUAN ENRIQUE CONCHA URETA.",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -413,8 +413,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d7483bca8bc46432962f92b8fd6782f4VFdwQmVVNXFSWGhOUkdOM1QxUlZNazUzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d7483bca8bc46432962f92b8fd6782f4VFdwQmVVNXFSWGhOUkdOM1QxUlZNazUzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d7483bca8bc46432962f92b8fd6782f4VFdwQmVVNXFSWGhOUkdOM1QxUlZNazUzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d7483bca8bc46432962f92b8fd6782f4VFdwQmVVNXFSWGhOUkdOM1QxUlZNazUzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -432,7 +432,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°12262 individualiza a Hipotecaria es una sociedad anónima (RUT 96546470-0). Sanción: sanción no extraída. Materia clasificada: Cumplimiento regulatorio.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4a4049baae8aa1ca31f8c5fec8ceaa66VFdwQmVVNXFSWGhOUkdOM1QxUlZNazVuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4a4049baae8aa1ca31f8c5fec8ceaa66VFdwQmVVNXFSWGhOUkdOM1QxUlZNazVuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A EY SERVICIOS PROFESIONALES DE AUDITORÍA Y ASESORÍAS LIMITADA Y AL SEÑOR DANIEL ZACHAROW MILLEO",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.2).",
@@ -459,8 +459,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4a4049baae8aa1ca31f8c5fec8ceaa66VFdwQmVVNXFSWGhOUkdOM1QxUlZNazVuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4a4049baae8aa1ca31f8c5fec8ceaa66VFdwQmVVNXFSWGhOUkdOM1QxUlZNazVuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4a4049baae8aa1ca31f8c5fec8ceaa66VFdwQmVVNXFSWGhOUkdOM1QxUlZNazVuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4a4049baae8aa1ca31f8c5fec8ceaa66VFdwQmVVNXFSWGhOUkdOM1QxUlZNazVuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -478,7 +478,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°11718 individualiza a CROWE AUDITORES CONSULTORES SpA (RUT 78120780-2). Sanción: sanción no extraída. Materia clasificada: Inversiones / custodia / mercado de valores.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d3dab4782a6ffe940b9196a13d6ae1dbVFdwQmVVNXFSWGROUkZrelQxUmplRTlSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d3dab4782a6ffe940b9196a13d6ae1dbVFdwQmVVNXFSWGROUkZrelQxUmplRTlSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A CROWE AUDITORES CONSULTORES SPA Y SR. SERGIO EDUARDO BASCUÑÁN RIVERA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.1).",
@@ -511,8 +511,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d3dab4782a6ffe940b9196a13d6ae1dbVFdwQmVVNXFSWGROUkZrelQxUmplRTlSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d3dab4782a6ffe940b9196a13d6ae1dbVFdwQmVVNXFSWGROUkZrelQxUmplRTlSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d3dab4782a6ffe940b9196a13d6ae1dbVFdwQmVVNXFSWGROUkZrelQxUmplRTlSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d3dab4782a6ffe940b9196a13d6ae1dbVFdwQmVVNXFSWGROUkZrelQxUmplRTlSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -530,7 +530,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A MICHAEL CLARK VARELA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f449e0ecf9418d52e8dbde81174271d0VFdwQmVVNXFSWGROUkZreFRXcFJlazUzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f449e0ecf9418d52e8dbde81174271d0VFdwQmVVNXFSWGROUkZreFRXcFJlazUzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A MICHAEL CLARK VARELA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -549,8 +549,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f449e0ecf9418d52e8dbde81174271d0VFdwQmVVNXFSWGROUkZreFRXcFJlazUzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f449e0ecf9418d52e8dbde81174271d0VFdwQmVVNXFSWGROUkZreFRXcFJlazUzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f449e0ecf9418d52e8dbde81174271d0VFdwQmVVNXFSWGROUkZreFRXcFJlazUzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f449e0ecf9418d52e8dbde81174271d0VFdwQmVVNXFSWGROUkZreFRXcFJlazUzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -568,7 +568,7 @@
         "laft_directo": false,
         "resumen": "RESUELVE RECURSO DE REPOSICIÓN DEDUCIDO POR ASESORÍAS E INVERSIONES A&C SPA.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=928efd921301af1f0fc2c0304824e2f7VFdwQmVVNXFSWGROUkZreFRXcEJNMDFSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=928efd921301af1f0fc2c0304824e2f7VFdwQmVVNXFSWGROUkZreFRXcEJNMDFSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "RESUELVE RECURSO DE REPOSICIÓN DEDUCIDO POR ASESORÍAS E INVERSIONES A&C SPA.",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -587,8 +587,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=928efd921301af1f0fc2c0304824e2f7VFdwQmVVNXFSWGROUkZreFRXcEJNMDFSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=928efd921301af1f0fc2c0304824e2f7VFdwQmVVNXFSWGROUkZreFRXcEJNMDFSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=928efd921301af1f0fc2c0304824e2f7VFdwQmVVNXFSWGROUkZreFRXcEJNMDFSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=928efd921301af1f0fc2c0304824e2f7VFdwQmVVNXFSWGROUkZreFRXcEJNMDFSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -606,7 +606,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A GUSTAVO RODOLFO CRUZAT MENDOZA.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f44d05cbecb883c9c4b2cdf759067525VFdwQmVVNXFSWGROUkZreFRXcEJNazlSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f44d05cbecb883c9c4b2cdf759067525VFdwQmVVNXFSWGROUkZreFRXcEJNazlSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A GUSTAVO RODOLFO CRUZAT MENDOZA.",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -625,8 +625,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f44d05cbecb883c9c4b2cdf759067525VFdwQmVVNXFSWGROUkZreFRXcEJNazlSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f44d05cbecb883c9c4b2cdf759067525VFdwQmVVNXFSWGROUkZreFRXcEJNazlSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f44d05cbecb883c9c4b2cdf759067525VFdwQmVVNXFSWGROUkZreFRXcEJNazlSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f44d05cbecb883c9c4b2cdf759067525VFdwQmVVNXFSWGROUkZreFRXcEJNazlSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -644,7 +644,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°10995 individualiza a Inversiones Odisea Limitada ( (RUT 76048378-8). Sanción: sanción no extraída. Materia clasificada: Control interno / gestión de riesgos.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=8fc3e7db78dad9e96084a2c4c62e5078VFdwQmVVNXFSWGROUkZrd1RYcFZkMDFuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=8fc3e7db78dad9e96084a2c4c62e5078VFdwQmVVNXFSWGROUkZrd1RYcFZkMDFuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A PRINCIPAL ASSET MANAGEMENT ADMINISTRADORA GENERAL DE FONDOS S.A.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.13).",
@@ -677,8 +677,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=8fc3e7db78dad9e96084a2c4c62e5078VFdwQmVVNXFSWGROUkZrd1RYcFZkMDFuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=8fc3e7db78dad9e96084a2c4c62e5078VFdwQmVVNXFSWGROUkZrd1RYcFZkMDFuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=8fc3e7db78dad9e96084a2c4c62e5078VFdwQmVVNXFSWGROUkZrd1RYcFZkMDFuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=8fc3e7db78dad9e96084a2c4c62e5078VFdwQmVVNXFSWGROUkZrd1RYcFZkMDFuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -696,7 +696,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°10681 individualiza a Seguros de Vida Suramericana S.A (RUT 76263414-7). Sanción: sanción no extraída. Hecho/cargo extraído: Segœn la información proporcionada por la misma Sociedad, entre junio de 2022 y febrero de 2026, Seguros de Vida Suramericana S.A. comercializó, al menos, 81 pólizas a travØs de, al menos, 18 agentes de ventas que, o habían sido eliminados o no habían sido incorporados en las nóminas correspondientes a los meses en que tales seguros fueron colocados y que…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9b2c1da06997b34f3177f936642545a7VFdwQmVVNXFRVFZOUkZsNVRrUm5kMDFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9b2c1da06997b34f3177f936642545a7VFdwQmVVNXFRVFZOUkZsNVRrUm5kMDFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A SEGUROS DE VIDA SURAMERICANA S.A.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.2, hecho/cargo p.2).",
@@ -723,8 +723,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9b2c1da06997b34f3177f936642545a7VFdwQmVVNXFRVFZOUkZsNVRrUm5kMDFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9b2c1da06997b34f3177f936642545a7VFdwQmVVNXFRVFZOUkZsNVRrUm5kMDFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9b2c1da06997b34f3177f936642545a7VFdwQmVVNXFRVFZOUkZsNVRrUm5kMDFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9b2c1da06997b34f3177f936642545a7VFdwQmVVNXFRVFZOUkZsNVRrUm5kMDFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -742,7 +742,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°10680 individualiza a Corredores de Bolsa Limitada (RUT 96665450-3). Sanción: sanción no extraída. Hecho/cargo extraído: De acuerdo con la información proporcionada por Itaœ, e ntre noviembre de 2023 y enero de 2024, la Corredora ofertó e intermedió instrumentos fin ancieros dirigidos a inversionistas calificados, a 18 de sus clientes que no tenían tal calidad, quienes realizaron operaciones respecto de tales instrumentos, segœn el siguiente detalle: De acuerdo con la infor…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4ac786ba8751797e689d48fc8e449a8bVFdwQmVVNXFRVFZOUkZsNVRrUmpOVTlCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4ac786ba8751797e689d48fc8e449a8bVFdwQmVVNXFRVFZOUkZsNVRrUmpOVTlCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A ITAÚ CORREDORES DE BOLSA LIMITADA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.2, hecho/cargo p.2).",
@@ -769,8 +769,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4ac786ba8751797e689d48fc8e449a8bVFdwQmVVNXFRVFZOUkZsNVRrUmpOVTlCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4ac786ba8751797e689d48fc8e449a8bVFdwQmVVNXFRVFZOUkZsNVRrUmpOVTlCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4ac786ba8751797e689d48fc8e449a8bVFdwQmVVNXFRVFZOUkZsNVRrUmpOVTlCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=4ac786ba8751797e689d48fc8e449a8bVFdwQmVVNXFRVFZOUkZsNVRrUmpOVTlCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -788,7 +788,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°10269 individualiza a Vulion Capital S.A (RUT 77916171-4). Sanción: sanción no extraída. Hecho/cargo extraído: Que, mediante Oficio Reservado N°247.481, de 29 de diciembre de 2025 ;͞DĞŶƵŶĐŝĂ͟Ϳ͕ ůĂ DŝƌĞĐĐŝſŶ GĞŶĞƌĂů ĚĞ “ƵƉĞƌǀŝƐŝſŶ ĚĞ CŽŶĚƵĐƚĂ ĚĞ MĞƌĐĂĚŽ ;͞DG“CM͟Ϳ ƉƌĞƐĞŶƚſ una denuncia ĂŶƚĞ Ğů FŝƐĐĂů ĚĞ ůĂ UŶŝĚĂĚ ĚĞ IŶǀĞƐƚŝŐĂĐŝſŶ ;͞FŝƐĐĂů͟ Ž ͞UI͟Ϳ͕ en contra de Vulion Capital S.A., RUT N° 77.916.171-4 ;͞IŶǀĞƐƚŝŐĂĚĂ͟ o ͞Vulion͟Ϳ por incumplimientos detectados a los d…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=944dfebc1e99b4c9de8fccf2b467b9e1VFdwQmVVNXFRVFZOUkZsM1RrUlpNMDVSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=944dfebc1e99b4c9de8fccf2b467b9e1VFdwQmVVNXFRVFZOUkZsM1RrUlpNMDVSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A VULION CAPITAL S.A.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.1, hecho/cargo p.1).",
@@ -815,8 +815,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=944dfebc1e99b4c9de8fccf2b467b9e1VFdwQmVVNXFRVFZOUkZsM1RrUlpNMDVSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=944dfebc1e99b4c9de8fccf2b467b9e1VFdwQmVVNXFRVFZOUkZsM1RrUlpNMDVSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=944dfebc1e99b4c9de8fccf2b467b9e1VFdwQmVVNXFRVFZOUkZsM1RrUlpNMDVSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=944dfebc1e99b4c9de8fccf2b467b9e1VFdwQmVVNXFRVFZOUkZsM1RrUlpNMDVSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -834,7 +834,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°9913 individualiza a Inversiones A&C SpA (RUT 76775071-4). Sanción: sanción no extraída. Materia clasificada: Inversiones / custodia / mercado de valores.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f6b21eb89f0835f012661d0ffc3c443VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f6b21eb89f0835f012661d0ffc3c443VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A ASESORÍAS E INVERSIONES A&C SPA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.14).",
@@ -861,8 +861,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f6b21eb89f0835f012661d0ffc3c443VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f6b21eb89f0835f012661d0ffc3c443VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f6b21eb89f0835f012661d0ffc3c443VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f6b21eb89f0835f012661d0ffc3c443VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -880,7 +880,7 @@
         "laft_directo": false,
         "resumen": "RESUELVE REPOSICIÓN DEDUCIDA POR NEVASA S.A. CORREDORES DE BOLSA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=329b1be8c478604e31b44f72709bdeb5VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=329b1be8c478604e31b44f72709bdeb5VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "RESUELVE REPOSICIÓN DEDUCIDA POR NEVASA S.A. CORREDORES DE BOLSA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -899,8 +899,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=329b1be8c478604e31b44f72709bdeb5VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=329b1be8c478604e31b44f72709bdeb5VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=329b1be8c478604e31b44f72709bdeb5VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=329b1be8c478604e31b44f72709bdeb5VFdwQmVVNXFRVFZOUkZVMVRYcFZNVTFuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -918,7 +918,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN AL SEÑOR FRANCISCO GARDEWEG OSSA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=35ba8f8ef8a1ef8fbd79fe8a7f2a9974VFdwQmVVNXFRVFZOUkZVelQwUlZORTlCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=35ba8f8ef8a1ef8fbd79fe8a7f2a9974VFdwQmVVNXFRVFZOUkZVelQwUlZORTlCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN AL SEÑOR FRANCISCO GARDEWEG OSSA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -937,8 +937,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=35ba8f8ef8a1ef8fbd79fe8a7f2a9974VFdwQmVVNXFRVFZOUkZVelQwUlZORTlCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=35ba8f8ef8a1ef8fbd79fe8a7f2a9974VFdwQmVVNXFRVFZOUkZVelQwUlZORTlCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=35ba8f8ef8a1ef8fbd79fe8a7f2a9974VFdwQmVVNXFRVFZOUkZVelQwUlZORTlCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=35ba8f8ef8a1ef8fbd79fe8a7f2a9974VFdwQmVVNXFRVFZOUkZVelQwUlZORTlCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -956,7 +956,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°9558 individualiza a COOPERATIVA DE AHORRO Y CRÉDITO UNIÓN AÉREA LIMITADA (RUT 84156800-1). Sanción: sanción no extraída. Hecho/cargo extraído: En el marco de un proceso de recopilación de anteced entes, la Unidad de Investigación, constató posibles incumplimientos por parte de CAPUAL derivados de la falta de envío a sus titulares de los avisos de renovación de los depósitos a plazo y del estado con los movimientos, y de saldos de la cuenta de ahorro a plazo de los œltimos doce meses; y el uso de…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2c303f2b7f57d868774a92cb68d322b7VFdwQmVVNXFRVFZOUkZVelQwUlZORTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2c303f2b7f57d868774a92cb68d322b7VFdwQmVVNXFRVFZOUkZVelQwUlZORTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A COOPERATIVA DE AHORRO Y CRÉDITO UNIÓN AÉREA LIMITADA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.1, hecho/cargo p.1).",
@@ -983,8 +983,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2c303f2b7f57d868774a92cb68d322b7VFdwQmVVNXFRVFZOUkZVelQwUlZORTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2c303f2b7f57d868774a92cb68d322b7VFdwQmVVNXFRVFZOUkZVelQwUlZORTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2c303f2b7f57d868774a92cb68d322b7VFdwQmVVNXFRVFZOUkZVelQwUlZORTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2c303f2b7f57d868774a92cb68d322b7VFdwQmVVNXFRVFZOUkZVelQwUlZORTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1002,7 +1002,7 @@
         "laft_directo": false,
         "resumen": "RESUELVE REPOSICIÓN DEDUCIDA POR MBI CORREDORES DE BOLSA S.A.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=7acf77b19dda103fbeff7bb85b704a91VFdwQmVVNXFRVFZOUkZVeVQxUk5ORTVCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=7acf77b19dda103fbeff7bb85b704a91VFdwQmVVNXFRVFZOUkZVeVQxUk5ORTVCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "RESUELVE REPOSICIÓN DEDUCIDA POR MBI CORREDORES DE BOLSA S.A.",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -1021,8 +1021,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=7acf77b19dda103fbeff7bb85b704a91VFdwQmVVNXFRVFZOUkZVeVQxUk5ORTVCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=7acf77b19dda103fbeff7bb85b704a91VFdwQmVVNXFRVFZOUkZVeVQxUk5ORTVCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=7acf77b19dda103fbeff7bb85b704a91VFdwQmVVNXFRVFZOUkZVeVQxUk5ORTVCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=7acf77b19dda103fbeff7bb85b704a91VFdwQmVVNXFRVFZOUkZVeVQxUk5ORTVCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1040,7 +1040,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8942 individualiza a Entre los meses de mayo y octubre de 2024 , Banco Santander-Chile (RUT 97036000-K). Sanción: sanción no extraída. Materia clasificada: Cumplimiento regulatorio.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ec8635d2bd2e86ce15fbd6676f413143VFdwQmVVNXFRVFJOUkZVd1RucEJlVTFSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ec8635d2bd2e86ce15fbd6676f413143VFdwQmVVNXFRVFJOUkZVd1RucEJlVTFSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN DE MULTA A BANCO SANTANDER-CHILE",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.3).",
@@ -1067,8 +1067,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ec8635d2bd2e86ce15fbd6676f413143VFdwQmVVNXFRVFJOUkZVd1RucEJlVTFSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ec8635d2bd2e86ce15fbd6676f413143VFdwQmVVNXFRVFJOUkZVd1RucEJlVTFSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ec8635d2bd2e86ce15fbd6676f413143VFdwQmVVNXFRVFJOUkZVd1RucEJlVTFSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ec8635d2bd2e86ce15fbd6676f413143VFdwQmVVNXFRVFJOUkZVd1RucEJlVTFSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1086,7 +1086,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8941 individualiza a Durante los meses de mayo, junio y septiembre, todos d e 2024 , Banco de Chile (RUT 97004000-5). Sanción: sanción no extraída. Materia clasificada: Cumplimiento regulatorio.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=447e7983068e87151a1aafea66f4a272VFdwQmVVNXFRVFJOUkZVd1RucEJlRTlSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=447e7983068e87151a1aafea66f4a272VFdwQmVVNXFRVFJOUkZVd1RucEJlRTlSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN DE MULTA A BANCO DE CHILE",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.4).",
@@ -1113,8 +1113,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=447e7983068e87151a1aafea66f4a272VFdwQmVVNXFRVFJOUkZVd1RucEJlRTlSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=447e7983068e87151a1aafea66f4a272VFdwQmVVNXFRVFJOUkZVd1RucEJlRTlSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=447e7983068e87151a1aafea66f4a272VFdwQmVVNXFRVFJOUkZVd1RucEJlRTlSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=447e7983068e87151a1aafea66f4a272VFdwQmVVNXFRVFJOUkZVd1RucEJlRTlSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1132,7 +1132,7 @@
         "laft_directo": false,
         "resumen": "RESUELVE REPOSICIÓN DEDUCIDA POR LIQUITECH SpA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=afe95948f08d01ba44993b77214955ccVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTlSUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=afe95948f08d01ba44993b77214955ccVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTlSUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "RESUELVE REPOSICIÓN DEDUCIDA POR LIQUITECH SpA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -1151,8 +1151,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=afe95948f08d01ba44993b77214955ccVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTlSUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=afe95948f08d01ba44993b77214955ccVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTlSUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=afe95948f08d01ba44993b77214955ccVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTlSUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=afe95948f08d01ba44993b77214955ccVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTlSUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1170,7 +1170,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A VALORES SECURITY S.A., CORREDORES DE BOLSA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=389abb8d516ede665faaf5d8413044ebVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTEzUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=389abb8d516ede665faaf5d8413044ebVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTEzUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A VALORES SECURITY S.A., CORREDORES DE BOLSA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -1189,8 +1189,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=389abb8d516ede665faaf5d8413044ebVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTEzUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=389abb8d516ede665faaf5d8413044ebVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTEzUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=389abb8d516ede665faaf5d8413044ebVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTEzUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=389abb8d516ede665faaf5d8413044ebVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTEzUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1208,7 +1208,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8641 individualiza a Respecto del cliente Sociedad Radiodifusora Prema Limitada (RUT 78767690-1). Sanción: sanción no extraída. Hecho/cargo extraído: Reporte de inversiones de Reni Müller Knoop de febrer o de 2024, emitido por Credicorp Capital; Reporte de inversiones de Reni Müller Knoop de marzo d e 2024, emitido por Credicorp Capital;",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A LARRAÍN VIAL S.A. CORREDORA DE BOLSA.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.17, hecho/cargo p.17).",
@@ -1372,8 +1372,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1391,7 +1391,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8641 individualiza a Cartola patrimonial de Transportes Lmora Ltda. ( (RUT 79695460-4). Sanción: sanción no extraída. Hecho/cargo extraído: Corredora de Bolsa , en los siguientes tØrminos: ͞Infracción reiterada a lo dispuesto en el inciso primero del nœmero 3 de la Norma de CarÆcter General N°380, con relación a la Norma de CarÆcter General N°216 y el inciso segundo del artículo 8° de la Ley N°18.045, toda vez que, entre marzo y mayo de 2024, la Corredora ofertó e intermedió instrumentos diri…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A LARRAÍN VIAL S.A. CORREDORA DE BOLSA.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.17, hecho/cargo p.10).",
@@ -1555,8 +1555,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1574,7 +1574,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8641 individualiza a Carta enviada por BPH S.A. ( (RUT 96519830-K). Sanción: sanción no extraída. Hecho/cargo extraído: Corredora de Bolsa , en los siguientes tØrminos: ͞Infracción reiterada a lo dispuesto en el inciso primero del nœmero 3 de la Norma de CarÆcter General N°380, con relación a la Norma de CarÆcter General N°216 y el inciso segundo del artículo 8° de la Ley N°18.045, toda vez que, entre marzo y mayo de 2024, la Corredora ofertó e intermedió instrumentos diri…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A LARRAÍN VIAL S.A. CORREDORA DE BOLSA.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.17, hecho/cargo p.9).",
@@ -1738,8 +1738,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1757,7 +1757,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8641 individualiza a Declaración jurada de inversionista calificado de Gather Consultores SpA ( (RUT 76216210-5). Sanción: sanción no extraída. Materia clasificada: Conducta de mercado / seguros.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A LARRAÍN VIAL S.A. CORREDORA DE BOLSA.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.18).",
@@ -1921,8 +1921,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -1940,7 +1940,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8641 individualiza a Carta enviada por Inversiones Transportes y Servicio Ltda. ( (RUT 78764410-4). Sanción: sanción no extraída. Materia clasificada: Conducta de mercado / seguros.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A LARRAÍN VIAL S.A. CORREDORA DE BOLSA.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.19).",
@@ -2104,8 +2104,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2123,7 +2123,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8641 individualiza a Carta enviada por Its Reciclaje Ltda. ( (RUT 76865295-3). Sanción: sanción no extraída. Materia clasificada: Conducta de mercado / seguros.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A LARRAÍN VIAL S.A. CORREDORA DE BOLSA.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.20).",
@@ -2287,8 +2287,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=729f15f690f1d3078750afe46c2679aaVFdwQmVVNXFRVFJOUkZWNlRVUlZOVTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2306,7 +2306,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°8401 individualiza a UNIDAD MUTUOS HIPOTECARIOS S.A (RUT 77342206-0). Sanción: sanción no extraída. Materia clasificada: Cumplimiento regulatorio.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8f6d2664faa8016bb7a7d0202ac7e12VFdwQmVVNXFRVFJOUkZWNVRYcEZNMDVuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8f6d2664faa8016bb7a7d0202ac7e12VFdwQmVVNXFRVFJOUkZWNVRYcEZNMDVuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A UNIDAD MUTUOS HIPOTECARIOS S.A.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.1).",
@@ -2333,8 +2333,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8f6d2664faa8016bb7a7d0202ac7e12VFdwQmVVNXFRVFJOUkZWNVRYcEZNMDVuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8f6d2664faa8016bb7a7d0202ac7e12VFdwQmVVNXFRVFJOUkZWNVRYcEZNMDVuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8f6d2664faa8016bb7a7d0202ac7e12VFdwQmVVNXFRVFJOUkZWNVRYcEZNMDVuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8f6d2664faa8016bb7a7d0202ac7e12VFdwQmVVNXFRVFJOUkZWNVRYcEZNMDVuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2352,7 +2352,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A NEVASA S.A. CORREDORES DE BOLSA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cabef5a30836424b559c957a07eb6cfdVFdwQmVVNXFRVFJOUkZWNFRucEJlVTVuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cabef5a30836424b559c957a07eb6cfdVFdwQmVVNXFRVFJOUkZWNFRucEJlVTVuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A NEVASA S.A. CORREDORES DE BOLSA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -2371,8 +2371,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cabef5a30836424b559c957a07eb6cfdVFdwQmVVNXFRVFJOUkZWNFRucEJlVTVuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cabef5a30836424b559c957a07eb6cfdVFdwQmVVNXFRVFJOUkZWNFRucEJlVTVuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cabef5a30836424b559c957a07eb6cfdVFdwQmVVNXFRVFJOUkZWNFRucEJlVTVuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=cabef5a30836424b559c957a07eb6cfdVFdwQmVVNXFRVFJOUkZWNFRucEJlVTVuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2390,7 +2390,7 @@
         "laft_directo": false,
         "resumen": "APLICA SANCIÓN A ANDRÉS FELIPE ROJAS FIGUEROA",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f1e255d0977c187f6c00a69ade4fed3VFdwQmVVNXFRVE5OUkZWM1RXcEZNMDVCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f1e255d0977c187f6c00a69ade4fed3VFdwQmVVNXFRVE5OUkZWM1RXcEZNMDVCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A ANDRÉS FELIPE ROJAS FIGUEROA",
         "notes": "Captura automática de índice CMF. cmf-doc-agent-1.0: documento leído, pero no se individualizó una entidad jurídica emitible.",
@@ -2409,8 +2409,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f1e255d0977c187f6c00a69ade4fed3VFdwQmVVNXFRVE5OUkZWM1RXcEZNMDVCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f1e255d0977c187f6c00a69ade4fed3VFdwQmVVNXFRVE5OUkZWM1RXcEZNMDVCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f1e255d0977c187f6c00a69ade4fed3VFdwQmVVNXFRVE5OUkZWM1RXcEZNMDVCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=0f1e255d0977c187f6c00a69ade4fed3VFdwQmVVNXFRVE5OUkZWM1RXcEZNMDVCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2428,7 +2428,7 @@
         "laft_directo": true,
         "resumen": "La resolución CMF N°8062 individualiza a MBI Corredores de Bolsa S.A (RUT 96921130-0). Sanción: sanción no extraída. Hecho/cargo extraído: De acuerdo con la información proporcionada por MBI, entre los meses de junio y agosto de 2024, la Corredora ofertó e intermedió instrumentos financieros dirigidos a inversionistas calificados, a 123 de sus clientes que no tenían tal cali dad, quienes realizaron operaciones respecto de tales instrumentos, de acuerdo con el detalle contenido en el anexo al…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A MBI CORREDORES DE BOLSA S.A.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.2, hecho/cargo p.2).",
@@ -2461,8 +2461,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2480,7 +2480,7 @@
         "laft_directo": true,
         "resumen": "La resolución CMF N°8062 individualiza a mandato de administración de cartera a MBI Inversiones S .A. ( (RUT 76023608-K). Sanción: sanción no extraída. Hecho/cargo extraído: No obstante, la Corredora, en cumplimiento de sus políticas internas y de las normativas vigentes, procedió a llevar a cabo un exhaustivo proc eso de debida diligencia sobre dichos clientes al momento de detectar transacciones sobre este tipo de fondos. Una vez confirmada su elegibilidad a través de este pr oceso de debida diligencia, la Corredora procedi…",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A MBI CORREDORES DE BOLSA S.A.",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.6, hecho/cargo p.4).",
@@ -2513,8 +2513,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=3ca70b057f2d3b58c43d9eee1611ab90VFdwQmVVNXFRVE5OUkZWM1RWUm5NMDVuUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2532,7 +2532,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°7873 individualiza a CAMERON PARTNERS ADMINISTRADORA DE FONDOS S.A. 210 UF (RUT 77009274-4). Sanción: Multa UF 210. Hecho/cargo extraído: INFRACCIONES A LOS DEBERES DE INFORMACIÓN CONTINUA III.1.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A SOCIEDADES QUE INDICA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.3, sanción p.29, hecho/cargo p.3).",
@@ -2590,8 +2590,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     },
@@ -2609,7 +2609,7 @@
         "laft_directo": false,
         "resumen": "La resolución CMF N°7873 individualiza a SOCIEDAD ADMINISTRADORA RÍO PUELO S.A. 120 UF (RUT 77878812-8). Sanción: Multa UF 120. Materia clasificada: Deberes de información / reportabilidad.",
         "source_url": "https://www.cmfchile.cl/institucional/sanciones/sanciones_mercados_entidad.php",
-        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796767146",
+        "resolution_url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796864364",
         "event_group": "CMF resoluciones sancionatorias",
         "source_title": "APLICA SANCIÓN A SOCIEDADES QUE INDICA",
         "notes": "cmf-doc-agent-1.0: resolución oficial leída automáticamente (entidad p.5, sanción p.29).",
@@ -2667,8 +2667,8 @@
       },
       "changes": {
         "resolution_url": {
-          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796687703",
-          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796767146"
+          "before": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796767146",
+          "after": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=f968139d9c62d7604ae09e3605534c0cVFdwQmVVNXFRVE5OUkZFMFRucGpORTFCUFQwPQ==&secuencia=-1&t=1796864364"
         }
       }
     }
@@ -2677,7 +2677,7 @@
   "source_status": [
     {
       "source": "CMF",
-      "checked_at": "2026-12-08T21:59:05+00:00",
+      "checked_at": "2026-12-10T00:59:23+00:00",
       "fetch_status": "ok",
       "parse_status": "ok",
       "rows_seen": 59,
@@ -2691,7 +2691,7 @@
     },
     {
       "source": "SCJ",
-      "checked_at": "2026-12-08T21:59:09+00:00",
+      "checked_at": "2026-12-10T00:59:27+00:00",
       "fetch_status": "ok",
       "parse_status": "ok",
       "rows_seen": 24,
@@ -2705,7 +2705,7 @@
     },
     {
       "source": "SP",
-      "checked_at": "2026-12-08T21:59:11+00:00",
+      "checked_at": "2026-12-10T00:59:29+00:00",
       "fetch_status": "ok",
       "parse_status": "degraded",
       "rows_seen": 6,
@@ -2719,7 +2719,7 @@
     },
     {
       "source": "SUSESO",
-      "checked_at": "2026-12-08T21:59:10+00:00",
+      "checked_at": "2026-12-10T00:59:28+00:00",
       "fetch_status": "ok",
       "parse_status": "degraded",
       "rows_seen": 0,
@@ -2733,7 +2733,7 @@
     },
     {
       "source": "UAF",
-      "checked_at": "2026-12-08T21:59:04+00:00",
+      "checked_at": "2026-12-10T00:59:22+00:00",
       "fetch_status": "ok",
       "parse_status": "degraded",
       "rows_seen": 0,
