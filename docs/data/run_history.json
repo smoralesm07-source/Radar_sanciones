@@ -1,28 +1,5 @@
 [
   {
-    "run_at": "2026-10-28T16:44:10+00:00",
-    "status": "changed",
-    "from_year": 2026,
-    "to_year": 2026,
-    "sources": [
-      "UAF",
-      "CMF",
-      "SCJ",
-      "SUSESO",
-      "SP"
-    ],
-    "events_total": 1012,
-    "new_events": 0,
-    "updated_events": 73,
-    "source_health": {
-      "CMF": "ok",
-      "SCJ": "ok",
-      "SP": "degraded",
-      "SUSESO": "degraded",
-      "UAF": "degraded"
-    }
-  },
-  {
     "run_at": "2026-10-29T17:00:16+00:00",
     "status": "changed",
     "from_year": 2026,
@@ -668,6 +645,29 @@
   },
   {
     "run_at": "2026-12-10T00:59:35+00:00",
+    "status": "changed",
+    "from_year": 2026,
+    "to_year": 2026,
+    "sources": [
+      "UAF",
+      "CMF",
+      "SCJ",
+      "SUSESO",
+      "SP"
+    ],
+    "events_total": 1031,
+    "new_events": 0,
+    "updated_events": 84,
+    "source_health": {
+      "CMF": "ok",
+      "SCJ": "ok",
+      "SP": "degraded",
+      "SUSESO": "degraded",
+      "UAF": "degraded"
+    }
+  },
+  {
+    "run_at": "2026-12-11T03:40:21+00:00",
     "status": "changed",
     "from_year": 2026,
     "to_year": 2026,
