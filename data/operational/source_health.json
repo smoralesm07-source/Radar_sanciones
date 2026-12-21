@@ -1,7 +1,7 @@
 [
   {
     "source": "CMF",
-    "checked_at": "2026-12-18T16:24:15+00:00",
+    "checked_at": "2026-12-21T19:52:33+00:00",
     "fetch_status": "ok",
     "parse_status": "ok",
     "rows_seen": 60,
@@ -15,7 +15,7 @@
   },
   {
     "source": "SCJ",
-    "checked_at": "2026-12-18T16:24:19+00:00",
+    "checked_at": "2026-12-21T19:52:37+00:00",
     "fetch_status": "ok",
     "parse_status": "ok",
     "rows_seen": 24,
@@ -29,7 +29,7 @@
   },
   {
     "source": "SP",
-    "checked_at": "2026-12-18T16:24:20+00:00",
+    "checked_at": "2026-12-21T19:52:38+00:00",
     "fetch_status": "ok",
     "parse_status": "degraded",
     "rows_seen": 6,
@@ -43,7 +43,7 @@
   },
   {
     "source": "SUSESO",
-    "checked_at": "2026-12-18T16:24:19+00:00",
+    "checked_at": "2026-12-21T19:52:37+00:00",
     "fetch_status": "ok",
     "parse_status": "degraded",
     "rows_seen": 0,
@@ -57,7 +57,7 @@
   },
   {
     "source": "UAF",
-    "checked_at": "2026-12-18T16:24:13+00:00",
+    "checked_at": "2026-12-21T19:52:32+00:00",
     "fetch_status": "ok",
     "parse_status": "degraded",
     "rows_seen": 0,
